@@ -1,93 +1,75 @@
-🏁 Type Racer
+# 🏁 Type Racer
 
-A modern, smooth, and engaging typing race web app where you can practice typing or compete against an AI to improve speed, accuracy, and focus.
+A modern, smooth, and engaging **typing race web app** where you can **practice typing** or **compete against an AI** to improve speed, accuracy, and focus.
 
-Built with performance, simplicity, and clean UX in mind — no login required.
+Built with performance, simplicity, and clean UX in mind — **no login required**.
 
-✨ Features
+---
 
-🧑‍💻 Practice Alone Mode
+## ✨ Features
 
-Improve typing speed and accuracy at your own pace
+- 🧑‍💻 **Practice Alone Mode**
+  - ⌨️ Improve typing speed and accuracy
+  - 🔢 Choose difficulty: Beginner, Medium, Advanced
+  - 📝 Select text types: random text, quotes, motivation, proverbs, and more
 
-Choose difficulty: Beginner, Medium, Advanced
+- 🤖 **Compete with AI Mode**
+  - ⚡ Race against an AI that adapts to difficulty
+  - 🏆 Clear win/lose feedback after each race
+  - 🔄 Replay or ❌ Quit instantly after finishing
 
-Select text types: random text, quotes, motivation, proverbs, and more
+- 🎯 **Typing-Focused Experience**
+  - 🖊 Multi-line text layout for natural reading
+  - 📊 Real-time WPM, accuracy, and errors tracking
+  - 🔘 Replay & Quit buttons always visible (no scrolling)
 
-🤖 Compete with AI Mode
+- 🌙 **Modern UI**
+  - 🌓 Dark & Light mode
+  - ✨ Clean, distraction-free interface
+  - 🎨 Smooth animations and transitions
 
-Race against an AI that adapts to difficulty level
+- ⚡ **Fast & Lightweight**
+  - 🚫 No authentication required
+  - 🌐 Runs fully in the browser
+  - 💨 Optimized for desktop typing practice
 
-Clear win/lose feedback after each race
+---
 
-Replay or quit instantly after finishing
+## 🚀 Getting Started (Local Development)
 
-🎯 Typing-Focused Experience
+### Requirements
+- Node.js (via NVM recommended)
+- npm
 
-Multi-line text layout (natural reading flow)
-
-Real-time WPM, accuracy, and error tracking
-
-Replay & quit buttons always visible (no scrolling)
-
-🌙 Modern UI
-
-Dark & Light mode
-
-Clean, minimal, distraction-free interface
-
-Smooth animations and transitions
-
-⚡ Fast & Lightweight
-
-No authentication required
-
-Runs fully in the browser
-
-Optimized for desktop typing practice
-
-🚀 Getting Started (Local Development)
-Requirements
-
-Node.js (recommended via NVM)
-
-npm
-
-👉 Install Node.js using NVM:
-https://github.com/nvm-sh/nvm#installing-and-updating
-
-Run the project locally
-# 1. Install dependencies
+```bash
+# 1️⃣ Install dependencies
 npm install
 
-# 2. Start the development server
+# 2️⃣ Start development server
 npm run dev
 
-
-Once started, open your browser and enjoy the typing race experience.
+Open your browser and enjoy the typing race experience! ⌨️🏁
 
 🛠️ Tech Stack
 
-This project is built using modern web technologies:
+⚡ Vite – fast dev tooling
 
-Vite – lightning-fast development tooling
+🖥 React – component-based UI
 
-React – component-based UI
+🔷 TypeScript – type-safe JS
 
-TypeScript – type-safe JavaScript
+🎨 Tailwind CSS – utility-first styling
 
-Tailwind CSS – utility-first styling
+🧩 shadcn/ui – modern UI components
 
-shadcn/ui – accessible and modern UI components
+🎯 Goal
 
-🎯 Project Goal
+Type Racer helps you:
 
-Type Racer is designed to:
+⏱ Improve typing speed & accuracy
 
-Improve typing speed and accuracy
+👀 Focus on screen-based typing
 
-Encourage focus on screen-based typing
+🏆 Learn in a fun & competitive way
 
-Provide a fun and competitive learning experience
-
-Stay simple, fast, and user-friendly
+💡 Stay simple, fast, and user-friendly
